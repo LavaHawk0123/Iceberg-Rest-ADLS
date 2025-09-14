@@ -1,0 +1,21 @@
+{
+    "arch": "x86_64",
+    "build": "h166bdaf_0",
+    "build_number": 0,
+    "channel": "conda-forge",
+    "depends": [
+        "ca-certificates",
+        "libgcc-ng >=10.3.0"
+    ],
+    "fn": "openssl-1.1.1o-h166bdaf_0.tar.bz2",
+    "license": "OpenSSL",
+    "license_family": "Apache",
+    "md5": "6172048796b123e542945d998f5150b7",
+    "name": "openssl",
+    "platform": "linux",
+    "size": 2225580,
+    "subdir": "linux-64",
+    "timestamp": 1651666459301,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/openssl-1.1.1o-h166bdaf_0.tar.bz2",
+    "version": "1.1.1o"
+}

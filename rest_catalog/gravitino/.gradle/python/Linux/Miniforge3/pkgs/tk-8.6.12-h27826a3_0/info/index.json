@@ -1,0 +1,16 @@
+{
+  "arch": "x86_64",
+  "build": "h27826a3_0",
+  "build_number": 0,
+  "depends": [
+    "libgcc-ng >=9.4.0",
+    "libzlib >=1.2.11,<1.3.0a0"
+  ],
+  "license": "TCL",
+  "license_family": "BSD",
+  "name": "tk",
+  "platform": "linux",
+  "subdir": "linux-64",
+  "timestamp": 1645033615058,
+  "version": "8.6.12"
+}

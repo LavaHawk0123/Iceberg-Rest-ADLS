@@ -1,0 +1,98 @@
+# This file created by conda-build 3.21.8
+# meta.yaml template originally from:
+# /home/conda/recipe_root, last modified Fri Apr  8 02:25:46 2022
+# ------------------------------------------------
+
+package:
+  name: pycosat
+  version: 0.6.3
+source:
+  sha256: abcaf3d6afb332b0d8363590d0aaa81f00f71142900fbae2608f7d595d5e4492
+  url: https://github.com/conda/pycosat/archive/0.6.3.tar.gz
+build:
+  number: '1010'
+  script: /home/conda/feedstock_root/build_artifacts/pycosat_1649384802055/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pla/bin/python
+    -m pip install . --no-deps -vv
+  string: py39hb9d737c_1010
+requirements:
+  build:
+    - _libgcc_mutex 0.1 conda_forge
+    - _openmp_mutex 4.5 1_gnu
+    - binutils_impl_linux-64 2.36.1 h193b22a_2
+    - binutils_linux-64 2.36 hf3e587d_9
+    - gcc_impl_linux-64 10.3.0 hf2f2afa_15
+    - gcc_linux-64 10.3.0 hc39de41_9
+    - kernel-headers_linux-64 2.6.32 he073ed8_15
+    - ld_impl_linux-64 2.36.1 hea4e1c9_2
+    - libgcc-devel_linux-64 10.3.0 he6cfe16_15
+    - libgcc-ng 11.2.0 h1d223b6_15
+    - libgomp 11.2.0 h1d223b6_15
+    - libsanitizer 10.3.0 h26c7422_15
+    - libstdcxx-ng 11.2.0 he4da1e4_15
+    - sysroot_linux-64 2.12 he073ed8_15
+  host:
+    - _libgcc_mutex 0.1 conda_forge
+    - _openmp_mutex 4.5 1_gnu
+    - bzip2 1.0.8 h7f98852_4
+    - ca-certificates 2021.10.8 ha878542_0
+    - ld_impl_linux-64 2.36.1 hea4e1c9_2
+    - libffi 3.4.2 h7f98852_5
+    - libgcc-ng 11.2.0 h1d223b6_15
+    - libgomp 11.2.0 h1d223b6_15
+    - libnsl 2.0.0 h7f98852_0
+    - libuuid 2.32.1 h7f98852_1000
+    - libzlib 1.2.11 h166bdaf_1014
+    - ncurses 6.3 h27087fc_1
+    - openssl 3.0.2 h166bdaf_1
+    - pip 22.0.4 pyhd8ed1ab_0
+    - python 3.9.12 h2660328_1_cpython
+    - python_abi 3.9 2_cp39
+    - readline 8.1 h46c0cb4_0
+    - setuptools 62.0.0 py39hf3d152e_0
+    - sqlite 3.37.1 h4ff8645_0
+    - tk 8.6.12 h27826a3_0
+    - tzdata 2022a h191b570_0
+    - wheel 0.37.1 pyhd8ed1ab_0
+    - xz 5.2.5 h516909a_1
+    - zlib 1.2.11 h166bdaf_1014
+  run:
+    - libgcc-ng >=10.3.0
+    - python >=3.9,<3.10.0a0
+    - python_abi 3.9.* *_cp39
+test:
+  files:
+    - qg3-08.cnf
+    - sudoku.py
+    - uf20-098.cnf
+  imports:
+    - pycosat
+about:
+  description: 'PicoSAT is a popular SAT solver written by Armin Biere in pure C.
+    This
+
+    package provides efficient Python bindings to picosat on the C level, i.e.
+
+    when importing pycosat, the picosat solver becomes part of the Python
+
+    process itself.
+
+    '
+  dev_url: https://github.com/conda/pycosat
+  doc_source_url: https://github.com/conda/pycosat/blob/master/README.rst
+  doc_url: https://pypi.python.org/pypi/pycosat
+  home: https://github.com/conda/pycosat
+  license: MIT
+  license_file:
+    - COPYRIGHT
+    - LICENSE
+  summary: Bindings to picosat (a SAT solver)
+extra:
+  copy_test_source_files: true
+  final: true
+  recipe-maintainers:
+    - jakirkham
+    - kalefranz
+    - mcg1969
+    - msarahan
+    - nehaljwani
+    - pelson

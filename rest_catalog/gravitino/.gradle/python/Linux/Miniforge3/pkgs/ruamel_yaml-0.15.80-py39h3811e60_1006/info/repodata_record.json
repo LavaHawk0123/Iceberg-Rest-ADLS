@@ -1,0 +1,23 @@
+{
+    "arch": "x86_64",
+    "build": "py39h3811e60_1006",
+    "build_number": 1006,
+    "channel": "conda-forge",
+    "depends": [
+        "libgcc-ng >=9.4.0",
+        "python >=3.9,<3.10.0a0",
+        "python_abi 3.9.* *_cp39",
+        "yaml >=0.2.5,<0.3.0a0"
+    ],
+    "fn": "ruamel_yaml-0.15.80-py39h3811e60_1006.tar.bz2",
+    "license": "MIT",
+    "license_family": "MIT",
+    "md5": "c9e96b53141c8b1bc214e6a90611e2ca",
+    "name": "ruamel_yaml",
+    "platform": "linux",
+    "size": 274003,
+    "subdir": "linux-64",
+    "timestamp": 1636009254128,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/ruamel_yaml-0.15.80-py39h3811e60_1006.tar.bz2",
+    "version": "0.15.80"
+}

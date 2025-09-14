@@ -1,0 +1,64 @@
+# This file created by conda-build 3.21.8
+# ------------------------------------------------
+
+package:
+  name: openssl
+  version: 1.1.1o
+source:
+  sha256: 9384a2b0570dd80358841464677115df785edb941c71211f75076d72fe6b438f
+  url: https://www.openssl.org/source/openssl-1.1.1o.tar.gz
+build:
+  no_link: lib/libcrypto.so.1.1
+  number: 0
+  run_exports:
+    - openssl >=1.1.1o,<1.1.2a
+  string: h166bdaf_0
+requirements:
+  build:
+    - _libgcc_mutex 0.1 conda_forge
+    - _openmp_mutex 4.5 2_gnu
+    - binutils_impl_linux-64 2.36.1 h193b22a_2
+    - binutils_linux-64 2.36 hf3e587d_9
+    - gcc_impl_linux-64 10.3.0 hf2f2afa_16
+    - gcc_linux-64 10.3.0 hc39de41_9
+    - kernel-headers_linux-64 2.6.32 he073ed8_15
+    - ld_impl_linux-64 2.36.1 hea4e1c9_2
+    - libgcc-devel_linux-64 10.3.0 he6cfe16_16
+    - libgcc-ng 11.2.0 h1d223b6_16
+    - libgomp 11.2.0 h1d223b6_16
+    - libnsl 2.0.0 h7f98852_0
+    - libsanitizer 10.3.0 h26c7422_16
+    - libstdcxx-ng 11.2.0 he4da1e4_16
+    - make 4.3 hd18ef5c_1
+    - perl 5.32.1 2_h7f98852_perl5
+    - sysroot_linux-64 2.12 he073ed8_15
+  host:
+    - _libgcc_mutex 0.1 conda_forge
+    - _openmp_mutex 4.5 2_gnu
+    - libgcc-ng 11.2.0 h1d223b6_16
+    - libgomp 11.2.0 h1d223b6_16
+  run:
+    - ca-certificates
+    - libgcc-ng >=10.3.0
+test:
+  commands:
+    - touch checksum.txt
+    - $PREFIX/bin/openssl sha256 checksum.txt
+about:
+  dev_url: https://github.com/openssl/openssl
+  doc_url: https://www.openssl.org/docs/man1.1.1/
+  home: http://www.openssl.org/
+  license: OpenSSL
+  license_family: Apache
+  license_file: LICENSE
+  summary: OpenSSL is an open-source implementation of the SSL and TLS protocols
+extra:
+  copy_test_source_files: true
+  feedstock-name: openssl
+  final: true
+  recipe-maintainers:
+    - carlodri
+    - jakirkham
+    - msarahan
+    - ocefpaf
+    - pelson

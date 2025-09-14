@@ -1,0 +1,24 @@
+{
+    "arch": "x86_64",
+    "build": "py39hb9d737c_1",
+    "build_number": 1,
+    "channel": "conda-forge",
+    "depends": [
+        "libgcc-ng >=10.3.0",
+        "python >=3.9,<3.10.0a0",
+        "python_abi 3.9.* *_cp39",
+        "six",
+        "tqdm"
+    ],
+    "fn": "conda-package-handling-1.8.1-py39hb9d737c_1.tar.bz2",
+    "license": "BSD-3-Clause",
+    "license_family": "BSD",
+    "md5": "1fadb17b68893d479b0a01981570a494",
+    "name": "conda-package-handling",
+    "platform": "linux",
+    "size": 1053757,
+    "subdir": "linux-64",
+    "timestamp": 1649385173101,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/conda-package-handling-1.8.1-py39hb9d737c_1.tar.bz2",
+    "version": "1.8.1"
+}

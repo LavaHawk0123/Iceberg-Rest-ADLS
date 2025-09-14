@@ -1,0 +1,100 @@
+# This file created by conda-build 3.21.8
+# meta.yaml template originally from:
+# /home/conda/recipe_root, last modified Fri Apr  8 02:29:50 2022
+# ------------------------------------------------
+
+package:
+  name: conda-package-handling
+  version: 1.8.1
+source:
+  sha256: 22d89206f55616b774a775038a6777b0d2e9b8706c23068c4d3091f114c8a4e8
+  url: https://github.com/conda/conda-package-handling/archive/1.8.1.tar.gz
+build:
+  entry_points:
+    - cph = conda_package_handling.cli:main
+  missing_dso_whitelist: null
+  number: '1'
+  script: /home/conda/feedstock_root/build_artifacts/conda-package-handling_1649385069444/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol/bin/python
+    -m pip install . --no-deps -vv
+  string: py39hb9d737c_1
+requirements:
+  build:
+    - _libgcc_mutex 0.1 conda_forge
+    - _openmp_mutex 4.5 1_gnu
+    - binutils_impl_linux-64 2.36.1 h193b22a_2
+    - binutils_linux-64 2.36 hf3e587d_9
+    - gcc_impl_linux-64 10.3.0 hf2f2afa_15
+    - gcc_linux-64 10.3.0 hc39de41_9
+    - kernel-headers_linux-64 2.6.32 he073ed8_15
+    - ld_impl_linux-64 2.36.1 hea4e1c9_2
+    - libgcc-devel_linux-64 10.3.0 he6cfe16_15
+    - libgcc-ng 11.2.0 h1d223b6_15
+    - libgomp 11.2.0 h1d223b6_15
+    - libsanitizer 10.3.0 h26c7422_15
+    - libstdcxx-ng 11.2.0 he4da1e4_15
+    - sysroot_linux-64 2.12 he073ed8_15
+  host:
+    - _libarchive_static_for_cph 3.3.3 h4d02ba4_5
+    - _libgcc_mutex 0.1 conda_forge
+    - _openmp_mutex 4.5 1_gnu
+    - bzip2 1.0.8 h7f98852_4
+    - ca-certificates 2021.10.8 ha878542_0
+    - cython 0.29.28 py39h5a03fae_2
+    - ld_impl_linux-64 2.36.1 hea4e1c9_2
+    - libffi 3.4.2 h7f98852_5
+    - libgcc-ng 11.2.0 h1d223b6_15
+    - libgomp 11.2.0 h1d223b6_15
+    - libnsl 2.0.0 h7f98852_0
+    - libstdcxx-ng 11.2.0 he4da1e4_15
+    - libuuid 2.32.1 h7f98852_1000
+    - libzlib 1.2.11 h166bdaf_1014
+    - ncurses 6.3 h27087fc_1
+    - openssl 3.0.2 h166bdaf_1
+    - pip 22.0.4 pyhd8ed1ab_0
+    - python 3.9.12 h2660328_1_cpython
+    - python_abi 3.9 2_cp39
+    - readline 8.1 h46c0cb4_0
+    - setuptools 62.0.0 py39hf3d152e_0
+    - sqlite 3.37.1 h4ff8645_0
+    - tk 8.6.12 h27826a3_0
+    - tzdata 2022a h191b570_0
+    - wheel 0.37.1 pyhd8ed1ab_0
+    - xz 5.2.5 h516909a_1
+    - zlib 1.2.11 h166bdaf_1014
+  run:
+    - libgcc-ng >=10.3.0
+    - python >=3.9,<3.10.0a0
+    - python_abi 3.9.* *_cp39
+    - six
+    - tqdm
+test:
+  commands:
+    - pytest tests -k "not test_secure_refusal_to_extract_abs_paths"
+  imports:
+    - conda_package_handling
+    - conda_package_handling.archive_utils_cy
+  requires:
+    - mock
+    - pytest
+    - pytest-cov
+    - pytest-mock
+  source_files:
+    - tests
+about:
+  home: https://github.com/conda/conda-package-handling
+  license: BSD-3-Clause
+  license_family: BSD
+  license_file:
+    - LICENSE
+    - static_deps_licenses/bzip2.txt
+    - static_deps_licenses/libarchive.txt
+    - static_deps_licenses/zlib.txt
+    - static_deps_licenses/zstd.txt
+  summary: Create and extract conda packages of various formats
+extra:
+  copy_test_source_files: true
+  final: true
+  recipe-maintainers:
+    - beckermr
+    - dbast
+    - msarahan

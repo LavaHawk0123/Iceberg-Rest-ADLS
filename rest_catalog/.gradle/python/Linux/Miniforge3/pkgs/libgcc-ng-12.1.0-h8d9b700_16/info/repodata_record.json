@@ -1,0 +1,23 @@
+{
+    "arch": "x86_64",
+    "build": "h8d9b700_16",
+    "build_number": 16,
+    "channel": "conda-forge",
+    "constrains": [
+        "libgomp 12.1.0 h8d9b700_16"
+    ],
+    "depends": [
+        "_libgcc_mutex 0.1 conda_forge",
+        "_openmp_mutex >=4.5"
+    ],
+    "fn": "libgcc-ng-12.1.0-h8d9b700_16.tar.bz2",
+    "license": "GPL-3.0-only WITH GCC-exception-3.1",
+    "md5": "4f05bc9844f7c101e6e147dab3c88d5c",
+    "name": "libgcc-ng",
+    "platform": "linux",
+    "size": 962749,
+    "subdir": "linux-64",
+    "timestamp": 1652326210524,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/libgcc-ng-12.1.0-h8d9b700_16.tar.bz2",
+    "version": "12.1.0"
+}

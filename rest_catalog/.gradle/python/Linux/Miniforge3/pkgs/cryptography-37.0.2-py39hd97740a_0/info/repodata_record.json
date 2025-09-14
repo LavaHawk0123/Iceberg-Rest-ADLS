@@ -1,0 +1,24 @@
+{
+    "arch": "x86_64",
+    "build": "py39hd97740a_0",
+    "build_number": 0,
+    "channel": "conda-forge",
+    "depends": [
+        "cffi >=1.12",
+        "libgcc-ng >=10.3.0",
+        "openssl >=1.1.1o,<1.1.2a",
+        "python >=3.9,<3.10.0a0",
+        "python_abi 3.9.* *_cp39"
+    ],
+    "fn": "cryptography-37.0.2-py39hd97740a_0.tar.bz2",
+    "license": "Apache-2.0 AND BSD-3-Clause AND PSF-2.0 AND MIT",
+    "license_family": "BSD",
+    "md5": "11780968ae65fdeb1a0bc294d211597d",
+    "name": "cryptography",
+    "platform": "linux",
+    "size": 1597007,
+    "subdir": "linux-64",
+    "timestamp": 1652967425934,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/cryptography-37.0.2-py39hd97740a_0.tar.bz2",
+    "version": "37.0.2"
+}

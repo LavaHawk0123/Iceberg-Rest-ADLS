@@ -1,0 +1,21 @@
+{
+    "arch": "x86_64",
+    "build": "py39hb9d737c_1010",
+    "build_number": 1010,
+    "channel": "conda-forge",
+    "depends": [
+        "libgcc-ng >=10.3.0",
+        "python >=3.9,<3.10.0a0",
+        "python_abi 3.9.* *_cp39"
+    ],
+    "fn": "pycosat-0.6.3-py39hb9d737c_1010.tar.bz2",
+    "license": "MIT",
+    "md5": "b7d981539b1a880d19c6a158104a3fa1",
+    "name": "pycosat",
+    "platform": "linux",
+    "size": 110119,
+    "subdir": "linux-64",
+    "timestamp": 1649384890251,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/pycosat-0.6.3-py39hb9d737c_1010.tar.bz2",
+    "version": "0.6.3"
+}

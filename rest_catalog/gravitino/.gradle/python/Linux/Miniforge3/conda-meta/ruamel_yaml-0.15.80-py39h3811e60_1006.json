@@ -1,0 +1,555 @@
+{
+    "arch": "x86_64",
+    "build": "py39h3811e60_1006",
+    "build_number": 1006,
+    "channel": "conda-forge",
+    "depends": [
+        "libgcc-ng >=9.4.0",
+        "python >=3.9,<3.10.0a0",
+        "python_abi 3.9.* *_cp39",
+        "yaml >=0.2.5,<0.3.0a0"
+    ],
+    "extracted_package_dir": "/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/gravitino/.gradle/python/Linux/Miniforge3/pkgs/ruamel_yaml-0.15.80-py39h3811e60_1006",
+    "files": [
+        "lib/python3.9/site-packages/ruamel_yaml/__init__.py",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/__init__.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/anchor.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/comments.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/compat.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/composer.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/configobjwalker.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/constructor.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/cyaml.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/dumper.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/emitter.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/error.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/events.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/loader.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/main.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/nodes.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/parser.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/reader.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/representer.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/resolver.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/scalarfloat.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/scalarint.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/scalarstring.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/scanner.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/serializer.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/timestamp.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/tokens.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/__pycache__/util.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/anchor.py",
+        "lib/python3.9/site-packages/ruamel_yaml/comments.py",
+        "lib/python3.9/site-packages/ruamel_yaml/compat.py",
+        "lib/python3.9/site-packages/ruamel_yaml/composer.py",
+        "lib/python3.9/site-packages/ruamel_yaml/configobjwalker.py",
+        "lib/python3.9/site-packages/ruamel_yaml/constructor.py",
+        "lib/python3.9/site-packages/ruamel_yaml/cyaml.py",
+        "lib/python3.9/site-packages/ruamel_yaml/dumper.py",
+        "lib/python3.9/site-packages/ruamel_yaml/emitter.py",
+        "lib/python3.9/site-packages/ruamel_yaml/error.py",
+        "lib/python3.9/site-packages/ruamel_yaml/events.py",
+        "lib/python3.9/site-packages/ruamel_yaml/ext/__init__.py",
+        "lib/python3.9/site-packages/ruamel_yaml/ext/__pycache__/__init__.cpython-39.pyc",
+        "lib/python3.9/site-packages/ruamel_yaml/ext/_ruamel_yaml.cpython-39-x86_64-linux-gnu.so",
+        "lib/python3.9/site-packages/ruamel_yaml/loader.py",
+        "lib/python3.9/site-packages/ruamel_yaml/main.py",
+        "lib/python3.9/site-packages/ruamel_yaml/nodes.py",
+        "lib/python3.9/site-packages/ruamel_yaml/parser.py",
+        "lib/python3.9/site-packages/ruamel_yaml/reader.py",
+        "lib/python3.9/site-packages/ruamel_yaml/representer.py",
+        "lib/python3.9/site-packages/ruamel_yaml/resolver.py",
+        "lib/python3.9/site-packages/ruamel_yaml/scalarfloat.py",
+        "lib/python3.9/site-packages/ruamel_yaml/scalarint.py",
+        "lib/python3.9/site-packages/ruamel_yaml/scalarstring.py",
+        "lib/python3.9/site-packages/ruamel_yaml/scanner.py",
+        "lib/python3.9/site-packages/ruamel_yaml/serializer.py",
+        "lib/python3.9/site-packages/ruamel_yaml/timestamp.py",
+        "lib/python3.9/site-packages/ruamel_yaml/tokens.py",
+        "lib/python3.9/site-packages/ruamel_yaml/util.py",
+        "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/INSTALLER",
+        "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/LICENSE",
+        "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/METADATA",
+        "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/RECORD",
+        "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/REQUESTED",
+        "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/WHEEL",
+        "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/direct_url.json",
+        "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/top_level.txt"
+    ],
+    "fn": "ruamel_yaml-0.15.80-py39h3811e60_1006.tar.bz2",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/gravitino/.gradle/python/Linux/Miniforge3/pkgs/ruamel_yaml-0.15.80-py39h3811e60_1006",
+        "type": 1
+    },
+    "md5": "c9e96b53141c8b1bc214e6a90611e2ca",
+    "name": "ruamel_yaml",
+    "package_tarball_full_path": "/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/gravitino/.gradle/python/Linux/Miniforge3/pkgs/ruamel_yaml-0.15.80-py39h3811e60_1006.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "098532dfa10fc23aff0833b7c0448312944e43577292b25e1d2ca843d0a1ed3b",
+                "sha256_in_prefix": "098532dfa10fc23aff0833b7c0448312944e43577292b25e1d2ca843d0a1ed3b",
+                "size_in_bytes": 792
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/__init__.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "a988905777a9e0d3a06c197769608af667a50b0e86132281df87ae3a1f665f10",
+                "sha256_in_prefix": "a988905777a9e0d3a06c197769608af667a50b0e86132281df87ae3a1f665f10",
+                "size_in_bytes": 868
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/anchor.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "75661f0719fc7e6a0699964b34d1e9a791c2ad4abb33e353d5294925fc11fa62",
+                "sha256_in_prefix": "75661f0719fc7e6a0699964b34d1e9a791c2ad4abb33e353d5294925fc11fa62",
+                "size_in_bytes": 522
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/comments.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "cc3c180bdd73b8927823506ef9fd350976a2b2f30189c447b1193fe05d94ed15",
+                "sha256_in_prefix": "cc3c180bdd73b8927823506ef9fd350976a2b2f30189c447b1193fe05d94ed15",
+                "size_in_bytes": 32034
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/compat.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "ba197ae961b0951eeb7a04b91f5a7c5c9729780124312407c4559665a8dbdb94",
+                "sha256_in_prefix": "ba197ae961b0951eeb7a04b91f5a7c5c9729780124312407c4559665a8dbdb94",
+                "size_in_bytes": 7393
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/composer.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "23caf585a8d11e2c880570c44e439ca09cd220911959c382fac65442fd92731e",
+                "sha256_in_prefix": "23caf585a8d11e2c880570c44e439ca09cd220911959c382fac65442fd92731e",
+                "size_in_bytes": 5185
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/configobjwalker.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "79191b459d98d7fff520b1552552d5b60fe4bc08a7b0ce3299e5ac992eb93971",
+                "sha256_in_prefix": "79191b459d98d7fff520b1552552d5b60fe4bc08a7b0ce3299e5ac992eb93971",
+                "size_in_bytes": 450
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/constructor.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "27077510d839d835e767730888ba3d1fa47d1121a643d771daf573384839c389",
+                "sha256_in_prefix": "27077510d839d835e767730888ba3d1fa47d1121a643d771daf573384839c389",
+                "size_in_bytes": 37286
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/cyaml.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "10271192348f047f93b27e2aaad3db3c0103cde98a23f010c455ede219ebf1d5",
+                "sha256_in_prefix": "10271192348f047f93b27e2aaad3db3c0103cde98a23f010c455ede219ebf1d5",
+                "size_in_bytes": 3424
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/dumper.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "5ebc453b882714682233ca9c9d94c95ca08fe7bd556c23e185a36261d70cfd7f",
+                "sha256_in_prefix": "5ebc453b882714682233ca9c9d94c95ca08fe7bd556c23e185a36261d70cfd7f",
+                "size_in_bytes": 2863
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/emitter.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "d7fe0b67a7c1c9304a4294b5d0cfd2174b243f24f8d644df29802040ef0583f7",
+                "sha256_in_prefix": "d7fe0b67a7c1c9304a4294b5d0cfd2174b243f24f8d644df29802040ef0583f7",
+                "size_in_bytes": 32768
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/error.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "26228d3a3977bcc21099433617c464e0b383d9bef836371ba6b7b55ec51f25ed",
+                "sha256_in_prefix": "26228d3a3977bcc21099433617c464e0b383d9bef836371ba6b7b55ec51f25ed",
+                "size_in_bytes": 7348
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/events.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "afbc180382d634b7dc1ae07e150563668bbe825fed5da8dd30d96fd278e8725e",
+                "sha256_in_prefix": "afbc180382d634b7dc1ae07e150563668bbe825fed5da8dd30d96fd278e8725e",
+                "size_in_bytes": 4527
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/loader.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "6fc6d18d6780e8bd95623bc62e8d34323e8481b27b561c3a5ae1ccba69c4a47f",
+                "sha256_in_prefix": "6fc6d18d6780e8bd95623bc62e8d34323e8481b27b561c3a5ae1ccba69c4a47f",
+                "size_in_bytes": 2398
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/main.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "ebd20b771d374949ad0c1904f515beec1db0fc7b0519fb468f478ab0a14188c4",
+                "sha256_in_prefix": "ebd20b771d374949ad0c1904f515beec1db0fc7b0519fb468f478ab0a14188c4",
+                "size_in_bytes": 32113
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/nodes.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "19d114fd370747ed2f3cdb14c9ca028b6e7de07a794ef50c303aa18c3afc40bb",
+                "sha256_in_prefix": "19d114fd370747ed2f3cdb14c9ca028b6e7de07a794ef50c303aa18c3afc40bb",
+                "size_in_bytes": 3004
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/parser.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "75d8a1d6c6ce68dcedc366ba3067dab7056f1e8af291c9f4eadfe12e05491921",
+                "sha256_in_prefix": "75d8a1d6c6ce68dcedc366ba3067dab7056f1e8af291c9f4eadfe12e05491921",
+                "size_in_bytes": 14509
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/reader.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "61316af39feb9c314e0a7de29bd2264ca9934c7c99ae9cd6ec42754ce50c015a",
+                "sha256_in_prefix": "61316af39feb9c314e0a7de29bd2264ca9934c7c99ae9cd6ec42754ce50c015a",
+                "size_in_bytes": 6957
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/representer.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "eb648053b97a80e4114ee508132ca6f40de1b1a548b4fbec317236415be43c87",
+                "sha256_in_prefix": "eb648053b97a80e4114ee508132ca6f40de1b1a548b4fbec317236415be43c87",
+                "size_in_bytes": 26309
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/resolver.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "9a7da7b9438727ca420b2b2775ebeb46331c19f8f1d7a6602805a48df0f81c65",
+                "sha256_in_prefix": "9a7da7b9438727ca420b2b2775ebeb46331c19f8f1d7a6602805a48df0f81c65",
+                "size_in_bytes": 9756
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/scalarfloat.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "5bd4cda768f37e406aeecb66eb7b17206b547cca5da8e8d2bf9d7b15583eff16",
+                "sha256_in_prefix": "5bd4cda768f37e406aeecb66eb7b17206b547cca5da8e8d2bf9d7b15583eff16",
+                "size_in_bytes": 2790
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/scalarint.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "8dd7362b490356ada102a2bc846ab40ca5fd8795c86ece603d2dec8797517df9",
+                "sha256_in_prefix": "8dd7362b490356ada102a2bc846ab40ca5fd8795c86ece603d2dec8797517df9",
+                "size_in_bytes": 2879
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/scalarstring.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "c138f1ddd9abb7e2bf3e4bdfe47939e72b14e9b38d4e41966beda22c6e6d1788",
+                "sha256_in_prefix": "c138f1ddd9abb7e2bf3e4bdfe47939e72b14e9b38d4e41966beda22c6e6d1788",
+                "size_in_bytes": 3911
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/scanner.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "01b7c686a54a662a87889cbbe391ee4b53a29f08ee4329ab24b58b348fffed4f",
+                "sha256_in_prefix": "01b7c686a54a662a87889cbbe391ee4b53a29f08ee4329ab24b58b348fffed4f",
+                "size_in_bytes": 32406
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/serializer.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "0697995ecb520285470050391ba209079ad201d5dc8ffa0a20d855b8bf1c2856",
+                "sha256_in_prefix": "0697995ecb520285470050391ba209079ad201d5dc8ffa0a20d855b8bf1c2856",
+                "size_in_bytes": 5201
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/timestamp.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "6d6caffb30fa6739abc4e9544125e8b39aa9b392ef8d985c3febfdc57358a07b",
+                "sha256_in_prefix": "6d6caffb30fa6739abc4e9544125e8b39aa9b392ef8d985c3febfdc57358a07b",
+                "size_in_bytes": 1071
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/tokens.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "621937c00b028b41e53d07a80ebaf86d2371c3259c9a0d98c110ff3e3f5718e6",
+                "sha256_in_prefix": "621937c00b028b41e53d07a80ebaf86d2371c3259c9a0d98c110ff3e3f5718e6",
+                "size_in_bytes": 8065
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/__pycache__/util.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "c99e2605a2dd317b30efe24037702cfe599291ef2d07abee5688a4576d6d8ba4",
+                "sha256_in_prefix": "c99e2605a2dd317b30efe24037702cfe599291ef2d07abee5688a4576d6d8ba4",
+                "size_in_bytes": 4595
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/anchor.py",
+                "path_type": "hardlink",
+                "sha256": "2111a2abbc1ad039edd24d7912f48ac18c876487d6443144ab430339f14b3771",
+                "sha256_in_prefix": "2111a2abbc1ad039edd24d7912f48ac18c876487d6443144ab430339f14b3771",
+                "size_in_bytes": 234
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/comments.py",
+                "path_type": "hardlink",
+                "sha256": "2dfe4c0ad4d469b97f503182831e9df82e70dd9f739e2e71b266adc4c5fcf2e0",
+                "sha256_in_prefix": "2dfe4c0ad4d469b97f503182831e9df82e70dd9f739e2e71b266adc4c5fcf2e0",
+                "size_in_bytes": 34611
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/compat.py",
+                "path_type": "hardlink",
+                "sha256": "f840ffe87af2a9fa203fde6705d64ee5163d0e445269d5078a0d8b55a7a2a20c",
+                "sha256_in_prefix": "f840ffe87af2a9fa203fde6705d64ee5163d0e445269d5078a0d8b55a7a2a20c",
+                "size_in_bytes": 8484
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/composer.py",
+                "path_type": "hardlink",
+                "sha256": "2ba899c5bfb76c74a86949b0e549213dd52bd008c384473cb537556f5733b40e",
+                "sha256_in_prefix": "2ba899c5bfb76c74a86949b0e549213dd52bd008c384473cb537556f5733b40e",
+                "size_in_bytes": 8265
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/configobjwalker.py",
+                "path_type": "hardlink",
+                "sha256": "d70b13b4e5c5fb4856186df83c517efb086d110516f2bb63b5767c2e7d10d698",
+                "sha256_in_prefix": "d70b13b4e5c5fb4856186df83c517efb086d110516f2bb63b5767c2e7d10d698",
+                "size_in_bytes": 342
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/constructor.py",
+                "path_type": "hardlink",
+                "sha256": "728d0be2be6f07e97ac46c374081d7405969f6fd13bdaea184b8fe608f125a1d",
+                "sha256_in_prefix": "728d0be2be6f07e97ac46c374081d7405969f6fd13bdaea184b8fe608f125a1d",
+                "size_in_bytes": 67680
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/cyaml.py",
+                "path_type": "hardlink",
+                "sha256": "07b3fb6febf7ea7c5574aeb6965bde5237d4395bb8b5a7d56c7517a3975cd686",
+                "sha256_in_prefix": "07b3fb6febf7ea7c5574aeb6965bde5237d4395bb8b5a7d56c7517a3975cd686",
+                "size_in_bytes": 6616
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/dumper.py",
+                "path_type": "hardlink",
+                "sha256": "ee68962a0006ee03fa6e75879d9b1ab85f45fe28b8196dc124d1a9d74466bcf5",
+                "sha256_in_prefix": "ee68962a0006ee03fa6e75879d9b1ab85f45fe28b8196dc124d1a9d74466bcf5",
+                "size_in_bytes": 6625
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/emitter.py",
+                "path_type": "hardlink",
+                "sha256": "55ff5f8981c21cb88c950fb26ddb7d0b724e44c598ee4dd7b10166e1c53fa9fb",
+                "sha256_in_prefix": "55ff5f8981c21cb88c950fb26ddb7d0b724e44c598ee4dd7b10166e1c53fa9fb",
+                "size_in_bytes": 62589
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/error.py",
+                "path_type": "hardlink",
+                "sha256": "9a7b7c912cde02f3be4c800d2bb842e1dd8c5287603f84c7f7236c70e7100479",
+                "sha256_in_prefix": "9a7b7c912cde02f3be4c800d2bb842e1dd8c5287603f84c7f7236c70e7100479",
+                "size_in_bytes": 8619
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/events.py",
+                "path_type": "hardlink",
+                "sha256": "d160423e0a45cefe0c28337b8a302978f4cfe7c6f1cd334cecc7b51e2d0703c8",
+                "sha256_in_prefix": "d160423e0a45cefe0c28337b8a302978f4cfe7c6f1cd334cecc7b51e2d0703c8",
+                "size_in_bytes": 3902
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/ext/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/ext/__pycache__/__init__.cpython-39.pyc",
+                "path_type": "hardlink",
+                "sha256": "88f6afc60ac704e4a566020523dc42cd95ba03a580c22f845b8e0a0ef05934e9",
+                "sha256_in_prefix": "88f6afc60ac704e4a566020523dc42cd95ba03a580c22f845b8e0a0ef05934e9",
+                "size_in_bytes": 146
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/ext/_ruamel_yaml.cpython-39-x86_64-linux-gnu.so",
+                "path_type": "hardlink",
+                "sha256": "d35dabc0e69cc83b7c41eb076e94bf6651b25c28a4d1cbe3df9b2bbb76f12796",
+                "sha256_in_prefix": "d35dabc0e69cc83b7c41eb076e94bf6651b25c28a4d1cbe3df9b2bbb76f12796",
+                "size_in_bytes": 321984
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/loader.py",
+                "path_type": "hardlink",
+                "sha256": "7a04ed4b53eaa3f9e33a88f0a6ed2ba0cc6b7a5351dcbfd0c44b1d84c38303f8",
+                "sha256_in_prefix": "7a04ed4b53eaa3f9e33a88f0a6ed2ba0cc6b7a5351dcbfd0c44b1d84c38303f8",
+                "size_in_bytes": 2951
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/main.py",
+                "path_type": "hardlink",
+                "sha256": "f79846e4e5afd7899b46f7621665a2739282e2ec023e82a553e41775f596000d",
+                "sha256_in_prefix": "f79846e4e5afd7899b46f7621665a2739282e2ec023e82a553e41775f596000d",
+                "size_in_bytes": 53535
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/nodes.py",
+                "path_type": "hardlink",
+                "sha256": "2a094e3c8ddec7d46f5423a6ec23ed90f91d79841728b61b776262fec89a0c9d",
+                "sha256_in_prefix": "2a094e3c8ddec7d46f5423a6ec23ed90f91d79841728b61b776262fec89a0c9d",
+                "size_in_bytes": 3716
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/parser.py",
+                "path_type": "hardlink",
+                "sha256": "9f0f4e149247f3ea714fc8d6e9996def20818c7f070717f336e5984441b7c48e",
+                "sha256_in_prefix": "9f0f4e149247f3ea714fc8d6e9996def20818c7f070717f336e5984441b7c48e",
+                "size_in_bytes": 32328
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/reader.py",
+                "path_type": "hardlink",
+                "sha256": "aa4666c7ee879b1b46efae7984e470460176e580113f870fbc3c29af0c62e550",
+                "sha256_in_prefix": "aa4666c7ee879b1b46efae7984e470460176e580113f870fbc3c29af0c62e550",
+                "size_in_bytes": 10886
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/representer.py",
+                "path_type": "hardlink",
+                "sha256": "bda335d070c95777a2671baab8ba0374513a2ca5473aca36dd64b1dbe2c379bc",
+                "sha256_in_prefix": "bda335d070c95777a2671baab8ba0374513a2ca5473aca36dd64b1dbe2c379bc",
+                "size_in_bytes": 46281
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/resolver.py",
+                "path_type": "hardlink",
+                "sha256": "05616b449ba82b015e49ffec3b6db1d2e131f84990c896b9b1e4000217dbf980",
+                "sha256_in_prefix": "05616b449ba82b015e49ffec3b6db1d2e131f84990c896b9b1e4000217dbf980",
+                "size_in_bytes": 15309
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/scalarfloat.py",
+                "path_type": "hardlink",
+                "sha256": "c03e58c08a23f7cfed140ba6f8cedf95fc2efb83e6fed152b42fcad57ca0da1d",
+                "sha256_in_prefix": "c03e58c08a23f7cfed140ba6f8cedf95fc2efb83e6fed152b42fcad57ca0da1d",
+                "size_in_bytes": 3560
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/scalarint.py",
+                "path_type": "hardlink",
+                "sha256": "49851b79a02180e8e55e47ade7839859c9fdbf21c377fb5fb1f36ac0d7878fc5",
+                "sha256_in_prefix": "49851b79a02180e8e55e47ade7839859c9fdbf21c377fb5fb1f36ac0d7878fc5",
+                "size_in_bytes": 3256
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/scalarstring.py",
+                "path_type": "hardlink",
+                "sha256": "6473ca98b117eeb321f44d4335c0067d0149ad3657159e86368dfba3eb26d584",
+                "sha256_in_prefix": "6473ca98b117eeb321f44d4335c0067d0149ad3657159e86368dfba3eb26d584",
+                "size_in_bytes": 3901
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/scanner.py",
+                "path_type": "hardlink",
+                "sha256": "cfe2612d5e29eae126b8478370e4f31b2edd27986b71aa73a34e885aaba5fb69",
+                "sha256_in_prefix": "cfe2612d5e29eae126b8478370e4f31b2edd27986b71aa73a34e885aaba5fb69",
+                "size_in_bytes": 70263
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/serializer.py",
+                "path_type": "hardlink",
+                "sha256": "ba2fd0a8a4df93adb651458f8370dcdba1c2e4c722b7fed920a7c4c8d3bfe6e1",
+                "sha256_in_prefix": "ba2fd0a8a4df93adb651458f8370dcdba1c2e4c722b7fed920a7c4c8d3bfe6e1",
+                "size_in_bytes": 8412
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/timestamp.py",
+                "path_type": "hardlink",
+                "sha256": "276c272fd70b8d3ac864a7a79b4666bf1a77af2450759a0c283073378a85d569",
+                "sha256_in_prefix": "276c272fd70b8d3ac864a7a79b4666bf1a77af2450759a0c283073378a85d569",
+                "size_in_bytes": 782
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/tokens.py",
+                "path_type": "hardlink",
+                "sha256": "25b92b7c0299036e7a8ecc32232cd18a8f1cd70eade59a527c6ec41cc5e2b154",
+                "sha256_in_prefix": "25b92b7c0299036e7a8ecc32232cd18a8f1cd70eade59a527c6ec41cc5e2b154",
+                "size_in_bytes": 7027
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml/util.py",
+                "path_type": "hardlink",
+                "sha256": "2097b6a7cffc181aa9f80a781406af9566ec49329f9af43269c049da73735832",
+                "sha256_in_prefix": "2097b6a7cffc181aa9f80a781406af9566ec49329f9af43269c049da73735832",
+                "size_in_bytes": 6078
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "b56e82f3c5dee3fa57e3613b99ed2b13f8c8982e1afe338306cfc0da00417682",
+                "sha256_in_prefix": "b56e82f3c5dee3fa57e3613b99ed2b13f8c8982e1afe338306cfc0da00417682",
+                "size_in_bytes": 1121
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "2ddb3471d9d4ebfe97eba67235710c56a22de8d9f7aa25250500cb8d556a8d93",
+                "sha256_in_prefix": "2ddb3471d9d4ebfe97eba67235710c56a22de8d9f7aa25250500cb8d556a8d93",
+                "size_in_bytes": 932
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "4d917b139dd6030e3a6f8bbc0ebddd6f6652f0a4ac7d0ee6eaeb0c2aa6400d6e",
+                "sha256_in_prefix": "4d917b139dd6030e3a6f8bbc0ebddd6f6652f0a4ac7d0ee6eaeb0c2aa6400d6e",
+                "size_in_bytes": 4562
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "7851194dee44f865b7725451e3691a48a4b732f94d8cba42e3b9e241c46d297e",
+                "sha256_in_prefix": "7851194dee44f865b7725451e3691a48a4b732f94d8cba42e3b9e241c46d297e",
+                "size_in_bytes": 103
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "5bc7826422a670c9eff952615e61d11b7b2eb0a231657cb6394e38be914441f2",
+                "sha256_in_prefix": "5bc7826422a670c9eff952615e61d11b7b2eb0a231657cb6394e38be914441f2",
+                "size_in_bytes": 107
+            },
+            {
+                "_path": "lib/python3.9/site-packages/ruamel_yaml_conda-0.15.80.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "8bdb44d8da46cfad8b0b21deb3df2fbb2e6d9c1de7cb2ebec938c6bc351cff62",
+                "sha256_in_prefix": "8bdb44d8da46cfad8b0b21deb3df2fbb2e6d9c1de7cb2ebec938c6bc351cff62",
+                "size_in_bytes": 12
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "linux",
+    "requested_spec": "ruamel_yaml==0.15.80=py39h3811e60_1006",
+    "size": 274003,
+    "subdir": "linux-64",
+    "timestamp": 1636009254128,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/ruamel_yaml-0.15.80-py39h3811e60_1006.tar.bz2",
+    "version": "0.15.80"
+}

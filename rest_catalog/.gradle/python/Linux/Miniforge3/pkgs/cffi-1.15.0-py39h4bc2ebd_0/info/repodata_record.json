@@ -1,0 +1,23 @@
+{
+    "arch": "x86_64",
+    "build": "py39h4bc2ebd_0",
+    "build_number": 0,
+    "channel": "conda-forge",
+    "depends": [
+        "libffi >=3.4.2,<3.5.0a0",
+        "libgcc-ng >=9.4.0",
+        "pycparser",
+        "python >=3.9,<3.10.0a0",
+        "python_abi 3.9.* *_cp39"
+    ],
+    "fn": "cffi-1.15.0-py39h4bc2ebd_0.tar.bz2",
+    "license": "MIT",
+    "md5": "f6191bf565dee581e77549d63737751c",
+    "name": "cffi",
+    "platform": "linux",
+    "size": 232634,
+    "subdir": "linux-64",
+    "timestamp": 1636046167723,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/cffi-1.15.0-py39h4bc2ebd_0.tar.bz2",
+    "version": "1.15.0"
+}

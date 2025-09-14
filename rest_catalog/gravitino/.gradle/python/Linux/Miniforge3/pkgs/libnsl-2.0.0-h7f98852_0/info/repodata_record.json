@@ -1,0 +1,20 @@
+{
+    "arch": "x86_64",
+    "build": "h7f98852_0",
+    "build_number": 0,
+    "channel": "conda-forge",
+    "depends": [
+        "libgcc-ng >=9.4.0"
+    ],
+    "fn": "libnsl-2.0.0-h7f98852_0.tar.bz2",
+    "license": "GPL-2.0-only",
+    "license_family": "GPL",
+    "md5": "39b1328babf85c7c3a61636d9cd50206",
+    "name": "libnsl",
+    "platform": "linux",
+    "size": 31236,
+    "subdir": "linux-64",
+    "timestamp": 1633040059627,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/libnsl-2.0.0-h7f98852_0.tar.bz2",
+    "version": "2.0.0"
+}

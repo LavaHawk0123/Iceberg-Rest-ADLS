@@ -1,0 +1,21 @@
+{
+    "arch": "x86_64",
+    "build": "py39hf3d152e_5",
+    "build_number": 5,
+    "channel": "conda-forge",
+    "depends": [
+        "python >=3.9,<3.10.0a0",
+        "python_abi 3.9.* *_cp39"
+    ],
+    "fn": "pysocks-1.7.1-py39hf3d152e_5.tar.bz2",
+    "license": "BSD 3-Clause",
+    "license_family": "BSD",
+    "md5": "d34b97a2386932b97c7cb80916a673e7",
+    "name": "pysocks",
+    "platform": "linux",
+    "size": 28482,
+    "subdir": "linux-64",
+    "timestamp": 1648857337056,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/pysocks-1.7.1-py39hf3d152e_5.tar.bz2",
+    "version": "1.7.1"
+}

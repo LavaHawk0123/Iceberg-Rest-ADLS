@@ -1,0 +1,19 @@
+{
+    "arch": "x86_64",
+    "build": "h8d9b700_16",
+    "build_number": 16,
+    "channel": "conda-forge",
+    "depends": [
+        "_libgcc_mutex 0.1 conda_forge"
+    ],
+    "fn": "libgomp-12.1.0-h8d9b700_16.tar.bz2",
+    "license": "GPL-3.0-only WITH GCC-exception-3.1",
+    "md5": "f013cf7749536ce43d82afbffdf499ab",
+    "name": "libgomp",
+    "platform": "linux",
+    "size": 470318,
+    "subdir": "linux-64",
+    "timestamp": 1652326149948,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/libgomp-12.1.0-h8d9b700_16.tar.bz2",
+    "version": "12.1.0"
+}

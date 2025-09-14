@@ -1,0 +1,20 @@
+{
+    "arch": "x86_64",
+    "build": "py39hf3d152e_0",
+    "build_number": 0,
+    "channel": "conda-forge",
+    "depends": [
+        "python >=3.9,<3.10.0a0",
+        "python_abi 3.9.* *_cp39"
+    ],
+    "fn": "certifi-2022.5.18.1-py39hf3d152e_0.tar.bz2",
+    "license": "ISC",
+    "md5": "c6f766c4abf9207215c610187e61381a",
+    "name": "certifi",
+    "platform": "linux",
+    "size": 153680,
+    "subdir": "linux-64",
+    "timestamp": 1653012014746,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/certifi-2022.5.18.1-py39hf3d152e_0.tar.bz2",
+    "version": "2022.5.18.1"
+}

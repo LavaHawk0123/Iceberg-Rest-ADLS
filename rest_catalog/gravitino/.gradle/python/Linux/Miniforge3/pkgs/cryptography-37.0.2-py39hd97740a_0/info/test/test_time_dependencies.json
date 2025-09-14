@@ -1,0 +1,1 @@
+["pretend", "pytest-benchmark", "iso8601", "pytest-subtests", "pytest", "cryptography-vectors 37.0.2.*", "pytz", "hypothesis"]

@@ -1,0 +1,17 @@
+{
+    "arch": "x86_64",
+    "build": "ha878542_0",
+    "build_number": 0,
+    "channel": "conda-forge",
+    "depends": [],
+    "fn": "ca-certificates-2022.5.18.1-ha878542_0.tar.bz2",
+    "license": "ISC",
+    "md5": "352e93bbe1d604002b11bbcf425bf866",
+    "name": "ca-certificates",
+    "platform": "linux",
+    "size": 147839,
+    "subdir": "linux-64",
+    "timestamp": 1653003498352,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/ca-certificates-2022.5.18.1-ha878542_0.tar.bz2",
+    "version": "2022.5.18.1"
+}

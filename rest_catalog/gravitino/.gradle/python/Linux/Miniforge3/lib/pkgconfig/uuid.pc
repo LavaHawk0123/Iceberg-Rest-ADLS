@@ -1,0 +1,11 @@
+prefix=/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/gravitino/.gradle/python/Linux/Miniforge3
+exec_prefix=/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/gravitino/.gradle/python/Linux/Miniforge3
+libdir=/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/gravitino/.gradle/python/Linux/Miniforge3/lib
+includedir=/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/gravitino/.gradle/python/Linux/Miniforge3/include
+
+Name: uuid
+Description: Universally unique id library
+Version: 2.32.1
+Requires:
+Cflags: -I${includedir}/uuid
+Libs: -L${libdir} -luuid

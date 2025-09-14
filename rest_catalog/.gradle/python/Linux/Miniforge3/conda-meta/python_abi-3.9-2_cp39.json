@@ -1,0 +1,35 @@
+{
+    "arch": "x86_64",
+    "build": "2_cp39",
+    "build_number": 2,
+    "channel": "conda-forge",
+    "constrains": [
+        "pypy <0a0"
+    ],
+    "depends": [
+        "python 3.9.*"
+    ],
+    "extracted_package_dir": "/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/.gradle/python/Linux/Miniforge3/pkgs/python_abi-3.9-2_cp39",
+    "files": [],
+    "fn": "python_abi-3.9-2_cp39.tar.bz2",
+    "license": "BSD-3-Clause",
+    "license_family": "BSD",
+    "link": {
+        "source": "/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/.gradle/python/Linux/Miniforge3/pkgs/python_abi-3.9-2_cp39",
+        "type": 1
+    },
+    "md5": "39adde4247484de2bb4000122fdcf665",
+    "name": "python_abi",
+    "package_tarball_full_path": "/home/neo-ubuntu/Documents/MiniProjects/Iceberg-Rest-Catalog/rest_catalog/.gradle/python/Linux/Miniforge3/pkgs/python_abi-3.9-2_cp39.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": "linux",
+    "requested_spec": "python_abi==3.9=2_cp39",
+    "size": 4017,
+    "subdir": "linux-64",
+    "timestamp": 1624472010037,
+    "url": "https://conda.anaconda.org/conda-forge/linux-64/python_abi-3.9-2_cp39.tar.bz2",
+    "version": "3.9"
+}

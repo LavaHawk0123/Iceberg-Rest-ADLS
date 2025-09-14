@@ -1,0 +1,9 @@
+{
+  "c_compiler_version": "10",
+  "rust_compiler": "rust",
+  "openssl": "1.1.1",
+  "target_platform": "linux-64",
+  "channel_targets": "conda-forge main",
+  "c_compiler": "gcc",
+  "python": "3.9.* *_cpython"
+}
